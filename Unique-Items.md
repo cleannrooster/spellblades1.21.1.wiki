@@ -26,15 +26,15 @@
 
 (1.21.1): 50%-70% of all spell power is gained as Omniscience, which is added to your Spell Power at the end of calculations. -50% Spell Power. 
 
-**The Avatar **(Legacy)
+**The Avatar ** (Legacy)
 
 Up to +45% of any main Spell Power
 
-**Higher Purpose **(Legacy)
+**Higher Purpose ** (Legacy)
 
 Up to 25% of all non-Healing power gained as Healing Power.
 
-**Spell Oil **(Legacy)
+**Spell Oil ** (Legacy)
 
 Contains a random Spell, which can be right clicked onto any empty spell casting weapon.
 
